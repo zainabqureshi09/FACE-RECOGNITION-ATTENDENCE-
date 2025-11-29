@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+aiomysql
+face_recognition
+opencv-python
+pillow
+python-multipart
